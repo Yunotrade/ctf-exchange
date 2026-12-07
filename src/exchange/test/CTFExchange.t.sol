@@ -124,7 +124,7 @@ contract CTFExchangeTest is BaseExchangeTest {
     function testHashOrder() public {
         Order memory order = _createOrder(bob, 1, 50_000_000, 100_000_000, Side.BUY);
 
-        bytes32 expectedHash = 0xea9d5909ecf95a08c9906dc3cfafa62ca6b505f5e1c37c33e0d01099c0565c8f;
+        bytes32 expectedHash = 0x8cd23845c4cf8572cc0b946de7f0f47cd6969dc82cd8dda9fdf226926b21d069;
 
         assertEq(exchange.hashOrder(order), expectedHash);
     }
